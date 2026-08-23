@@ -1,6 +1,5 @@
 import React from 'react';
-import { Zap, ShieldCheck, Mail, Send, Phone, MessageSquare, ArrowUpRight, Heart } from 'lucide-react';
-import { SUCCESS_METRICS } from '../data/studentsData';
+import { Zap, Mail, Send, Phone, ArrowUpRight } from 'lucide-react';
 
 interface FooterProps {
   onOpenBooking: () => void;
@@ -59,7 +58,7 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onScrollToSection
                 British Council & IDP Ready
               </span>
               <span className="p-2 rounded-lg bg-slate-900 border border-slate-800 text-amber-400 font-bold">
-                Гарантия договора
+                Официальный договор
               </span>
             </div>
           </div>
@@ -138,18 +137,18 @@ export const Footer: React.FC<FooterProps> = ({ onOpenBooking, onScrollToSection
             <ul className="space-y-2 text-xs">
               <li className="flex items-center gap-2 text-slate-300">
                 <Send className="w-4 h-4 text-cyan-400" />
-                <a href="https://t.me/" target="_blank" rel="noreferrer" className="hover:text-white">@velox_ielts_support</a>
+                <a href="https://t.me/" target="_blank" rel="noreferrer" className="hover:text-white">@velox_ielts_kz</a>
               </li>
               <li className="flex items-center gap-2 text-slate-300">
                 <Mail className="w-4 h-4 text-cyan-400" />
-                <a href="mailto:support@velox-ielts.com" className="hover:text-white">support@velox-ielts.com</a>
+                <a href="mailto:support@velox-ielts.kz" className="hover:text-white">support@velox-ielts.kz</a>
               </li>
               <li className="flex items-center gap-2 text-slate-300">
                 <Phone className="w-4 h-4 text-cyan-400" />
-                <span>+7 (800) 555-35-90</span>
+                <span>+7 (777) 555-35-90</span>
               </li>
               <li className="text-slate-500 pt-1">
-                Ежедневно с 08:00 до 22:00 (МСК / GMT+3)
+                Ежедневно с 09:00 до 22:00 (Астана / GMT+5)
               </li>
             </ul>
           </div>
